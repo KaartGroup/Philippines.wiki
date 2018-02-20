@@ -1,7 +1,8 @@
 Digitizing missing roads identified through Kaart GIS analysis
 
-##Philippine Provinces
-If check, province has been mapped. If crossed-out, it's been validated.
+### Philippine Provinces
+
+If checked, province has been mapped. If crossed-out, it's been validated.
 
 - [x] ~~Eastern Manila District (NCR II)~~ - See https://github.com/mapamore/kaart-ph/issues/1
 - [x] ~~Northern Manila District (NCR III)~~ - See https://github.com/mapamore/kaart-ph/issues/1
