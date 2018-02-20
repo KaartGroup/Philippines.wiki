@@ -1,0 +1,72 @@
+Digitizing missing roads identified through Kaart GIS analysis
+
+##Philippine Provinces
+If check, province has been mapped. If crossed-out, it's been validated.
+
+- [x] ~~Eastern Manila District (NCR II)~~ - See https://github.com/mapamore/kaart-ph/issues/1
+- [x] ~~Northern Manila District (NCR III)~~ - See https://github.com/mapamore/kaart-ph/issues/1
+- [x] ~~Southern Manila District (NCR IV)~~ See https://github.com/mapamore/kaart-ph/issues/1
+- [x] ~~The Capital District (NCR I)~~ See https://github.com/mapamore/kaart-ph/issues/1
+- [ ] Agusan del Norte
+- [ ] Aklan
+- [ ] Albay
+- [ ] Antique
+- [ ] Apayao
+- [ ] Aurora
+- [ ] Bataan
+- [ ] Batanes
+- [x] Batangas - See https://github.com/mapamore/kaart-ph/issues/4
+- [ ] Benguet
+- [ ] Bohol
+- [ ] Bukidnon
+- [x] Bulacan - See https://github.com/mapamore/kaart-ph/issues/6
+- [ ] Cagayan
+- [ ] Camarines Norte
+- [ ] Camarines Sur
+- [ ] Capiz
+- [x] Cavite - See https://github.com/mapamore/kaart-ph/issues/5
+- [ ] Cebu
+- [ ] Compostela Valley
+- [ ] Cotabato (North Cotabato)
+- [ ] Davao del Norte
+- [ ] Davao del Sur
+- [ ] Davao Oriental
+- [ ] Guimaras
+- [ ] Ilocos Norte
+- [ ] Ilocos Sur
+- [ ] Iloilo
+- [ ] Isabela
+- [ ] La Union
+- [x] Laguna- See https://github.com/mapamore/kaart-ph/issues/8
+- [ ] Lanao del Norte
+- [ ] Lanao del Sur
+- [ ] Leyte
+- [ ] Marinduque
+- [ ] Masbate
+- [ ] Misamis Occidental
+- [ ] Misamis Oriental
+- [ ] Negros Occidental
+- [ ] Negros Oriental
+- [ ] Northern Samar
+- [ ] Nueva Ecija
+- [ ] Nueva Vizcaya
+- [ ] Occidental Mindoro
+- [ ] Oriental Mindoro
+- [x] Palawan
+- [x] Pampanga - See https://github.com/mapamore/kaart-ph/issues/10
+- [x] Pangasinan - See https://github.com/mapamore/kaart-ph/issues/2
+- [x] Quezon - See https://github.com/mapamore/kaart-ph/issues/3
+- [ ] Quirino
+- [x] ~~Rizal~~ See https://github.com/mapamore/kaart-ph/issues/7
+- [ ] Samar
+- [ ] Siquijor
+- [ ] Sorsogon
+- [ ] South Cotabato
+- [ ] Sultan Kudarat
+- [ ] Surigao del Norte
+- [ ] Surigao del Sur
+- [ ] Tarlac
+- [ ] Zambales
+- [ ] Zamboanga del Norte
+- [ ] Zamboanga del Sur
+- [ ] Zamboanga Sibugay
