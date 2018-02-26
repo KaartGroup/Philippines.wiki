@@ -53,7 +53,7 @@ If checked, province has been mapped. If crossed-out, it's been validated.
 - [ ] Nueva Vizcaya
 - [ ] Occidental Mindoro
 - [ ] Oriental Mindoro
-- [x] Palawan
+- [ ] Palawan
 - [x] Pampanga - See https://github.com/mapamore/kaart-ph/issues/10
 - [x] Pangasinan - See https://github.com/mapamore/kaart-ph/issues/2
 - [x] Quezon - See https://github.com/mapamore/kaart-ph/issues/3
