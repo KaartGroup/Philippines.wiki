@@ -1,3 +1,7 @@
+**2018-10-30**  :  This work-around has been made obsolete by the this JOSM plugin: [Strava Heatmap](https://github.com/JOSM/strava_heatmap)
+
+***
+
 Where available, the Strava [heatmaps](http://labs.strava.com/heatmap/) are very useful when aligning roads and imagery. 
 
 ### Issue
