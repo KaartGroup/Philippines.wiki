@@ -19,5 +19,5 @@ To use the more detailed heatmap, sign-in (or sign-up for a free Strava account)
 
 and add the following TMS entry under Imagery Preferences in JOSM,  replacing *MYVALUE* with what you got from your browser
 
-`tms[3,15]:https://heatmap-external-{switch:a,b,c}.strava.com/tiles-auth/both/bluered/{zoom}/{x}/{y}.png?Key-Pair-Id=MYVALUE&Signature=MYVALUE&Policy=MYVALUE`
+`tms[3,15]:https://heatmap-external-{switch:a,b,c}.strava.com/tiles-auth/both/bluered/{zoom}/{x}/{y}.png?Key-Pair-Id=MYVALUE&Policy=MYVALUE&Signature=MYVALUE`
 
